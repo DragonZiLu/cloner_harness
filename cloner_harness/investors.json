@@ -1,0 +1,476 @@
+{
+  "US": {
+    "Warren Buffett": {
+      "fund_name": "Berkshire Hathaway",
+      "cn_name": "沃伦·巴菲特",
+      "cik": "0001067983",
+      "market": "US",
+      "style": "value",
+      "tier": 1,
+      "weight": 1.0,
+      "note": "价值投资鼻祖，长期持有消费+金融，1965年以来年化约20%",
+      "books": [
+        "《巴菲特致股东的信》(合集，Lawrence Cunningham编纂)"
+      ],
+      "annualized_return_since_inception": "~20% (1965+)",
+      "annualized_return_15yr_est": "~15%"
+    },
+    "Charlie Munger": {
+      "fund_name": "Daily Journal Corp",
+      "cn_name": "查理·芒格",
+      "cik": "",
+      "market": "US",
+      "style": "value",
+      "weight": 0.9,
+      "note": "芒格个人持仓，极度集中，使用 fallback 数据；2023年去世",
+      "books": [
+        "《穷查理宝典》(Poor Charlie's Almanack)",
+        "《芒格之道》"
+      ],
+      "annualized_return_since_inception": "~18% (Daily Journal 1977-2022)",
+      "annualized_return_15yr_est": "~12%",
+      "tier": 1
+    },
+    "Li Lu": {
+      "fund_name": "Himalaya Capital",
+      "cn_name": "李录",
+      "cik": "0001658888",
+      "market": "US",
+      "style": "value",
+      "weight": 0.9,
+      "note": "芒格门徒/家族资产管理人，聚焦中美价值股，1998年以来年化约15%",
+      "books": [
+        "《文明、现代化、价值投资与中国》"
+      ],
+      "annualized_return_since_inception": "~15% (1998+)",
+      "annualized_return_15yr_est": "~12%",
+      "tier": 1
+    },
+    "Mohnish Pabrai": {
+      "fund_name": "Pabrai Funds",
+      "cn_name": "莫尼什·帕伯莱",
+      "cik": "",
+      "market": "US",
+      "style": "clone_value",
+      "weight": 0.9,
+      "note": "克隆大师策略发明者，1999年以来年化约14-15%",
+      "books": [
+        "《憨夺型投资者》(The Dhandho Investor)",
+        "《Mosaic: Perspectives on Investing》"
+      ],
+      "annualized_return_since_inception": "~15% (1999+)",
+      "annualized_return_15yr_est": "~13%",
+      "tier": 1
+    },
+    "Guy Spier": {
+      "fund_name": "Aquamarine Fund",
+      "cn_name": "盖伊·斯皮尔",
+      "cik": "0001423053",
+      "market": "US",
+      "style": "value",
+      "weight": 0.7,
+      "note": "Pabrai圈核心成员，1997年以来年化~10%+",
+      "books": [
+        "《一个价值投资者的教育》(The Education of a Value Investor)"
+      ],
+      "annualized_return_since_inception": "~10%+ (1997+)",
+      "annualized_return_15yr_est": "~9%",
+      "tier": 1
+    },
+    "Joel Greenblatt": {
+      "fund_name": "Gotham Capital",
+      "cn_name": "乔尔·格林布拉特",
+      "cik": "0001045124",
+      "market": "US",
+      "style": "magic_formula",
+      "weight": 0.8,
+      "note": "神奇公式发明者，1985-2006年化~40%(早期小规模)，后期~10%",
+      "books": [
+        "《股市稳赚》(The Little Book That Beats the Market)",
+        "《你也可以成为股市天才》"
+      ],
+      "annualized_return_since_inception": "~40% (1985-2006早期)",
+      "annualized_return_15yr_est": "~10%",
+      "tier": 2
+    },
+    "Seth Klarman": {
+      "fund_name": "Baupost Group",
+      "cn_name": "塞思·卡拉曼",
+      "cik": "0001061761",
+      "market": "US",
+      "style": "deep_value",
+      "weight": 0.9,
+      "note": "安全边际极致追求者，1982年以来年化~16-20%，含大量现金仓位",
+      "books": [
+        "《安全边际》(Margin of Safety，绝版，二手$3000+)"
+      ],
+      "annualized_return_since_inception": "~16-20% (1982+)",
+      "annualized_return_15yr_est": "~15%",
+      "tier": 2
+    },
+    "Howard Marks": {
+      "fund_name": "Oaktree Capital",
+      "cn_name": "霍华德·马克斯",
+      "cik": "",
+      "market": "US",
+      "style": "distressed_debt",
+      "weight": 0.8,
+      "note": "不良债务大师，逆向投资思想家，1988年以来年化~19%",
+      "books": [
+        "《投资最重要的事》(The Most Important Thing)",
+        "《周期》(Mastering the Market Cycle)"
+      ],
+      "annualized_return_since_inception": "~19% (1988+)",
+      "annualized_return_15yr_est": "~12%",
+      "tier": 2
+    },
+    "Bill Ackman": {
+      "fund_name": "Pershing Square",
+      "cn_name": "比尔·阿克曼",
+      "cik": "0001029160",
+      "market": "US",
+      "style": "concentrated_activist",
+      "weight": 0.8,
+      "note": "极度集中(通常8-12只)，公开披露活跃，2004年以来年化~16%但波动大",
+      "books": [
+        "无独立著作(通过股东信和媒体传播)"
+      ],
+      "annualized_return_since_inception": "~16% (2004+)",
+      "annualized_return_15yr_est": "~14%",
+      "tier": 2
+    },
+    "David Einhorn": {
+      "fund_name": "Greenlight Capital",
+      "cn_name": "大卫·艾因霍恩",
+      "cik": "0001033165",
+      "market": "US",
+      "style": "activist_value",
+      "weight": 0.7,
+      "note": "激进价值投资，做空+做多；1996-2015年年化~20%，后波动加大",
+      "books": [
+        "《空头之王》(Fooling Some of the People All of the Time)"
+      ],
+      "annualized_return_since_inception": "~20% (1996-2015); 后期波动大",
+      "annualized_return_15yr_est": "~8%",
+      "tier": 2
+    },
+    "Michael Burry": {
+      "fund_name": "Scion Asset Management",
+      "cn_name": "迈克尔·伯里",
+      "cik": "0001649192",
+      "market": "US",
+      "style": "contrarian",
+      "weight": 0.7,
+      "note": "大空头原型，逆向投资，2000-2008年化~20%+，近年波动极大",
+      "books": [
+        "无独立著作(《大空头》系Michael Lewis所著，非Burry本人)"
+      ],
+      "annualized_return_since_inception": "~20%+ (2000-2008); 近年波动大",
+      "annualized_return_15yr_est": "~10%",
+      "tier": 2
+    },
+    "Terry Smith": {
+      "fund_name": "Fundsmith",
+      "cn_name": "特里·史密斯",
+      "cik": "",
+      "market": "US",
+      "style": "quality_growth",
+      "weight": 0.8,
+      "note": "买最好的公司然后不动，2010年11月以来年化~18.2%",
+      "books": [
+        "《成长股的投资之道》(Investing for Growth，股东信合集)"
+      ],
+      "annualized_return_since_inception": "~18.2% (2010/11-2024)",
+      "annualized_return_15yr_est": "~18%",
+      "tier": 2
+    },
+    "Francisco García Paramés": {
+      "fund_name": "Cobas Asset Management",
+      "cn_name": "弗朗西斯科·加西亚·帕拉梅斯",
+      "cik": "",
+      "market": "US",
+      "style": "global_value",
+      "weight": 0.7,
+      "note": "西班牙版巴菲特，1989-2014年在Bestinver年化~16%",
+      "books": [
+        "《长期投资》(Investing for the Long Term)"
+      ],
+      "annualized_return_since_inception": "~16% (1989-2014 Bestinver)",
+      "annualized_return_15yr_est": "~12%",
+      "tier": 2
+    },
+    "Chuck Akre": {
+      "fund_name": "Akre Capital Management",
+      "cn_name": "查克·阿克雷",
+      "cik": "",
+      "market": "US",
+      "style": "compounding_machines",
+      "weight": 0.7,
+      "note": "复利机器理念，1989-2020年化~17%，已退休",
+      "books": [
+        "无独立著作(以三腿凳投资哲学闻名，见股东信)"
+      ],
+      "annualized_return_since_inception": "~17% (1989-2020)",
+      "annualized_return_15yr_est": "~14%",
+      "tier": 2
+    },
+    "Tom Gayner": {
+      "fund_name": "Markel Corp",
+      "cn_name": "汤姆·盖纳",
+      "cik": "",
+      "market": "US",
+      "style": "mini_buffett",
+      "weight": 0.7,
+      "note": "迷你巴菲特，1990年以来年化~12-13%，通过保险浮存金投资",
+      "books": [
+        "无独立著作(每年股东信是核心思想输出)"
+      ],
+      "annualized_return_since_inception": "~12-13% (1990+)",
+      "annualized_return_15yr_est": "~12%",
+      "tier": 2
+    },
+    "Stanley Druckenmiller": {
+      "fund_name": "Duquesne Family Office",
+      "cn_name": "斯坦利·德鲁肯米勒",
+      "cik": "",
+      "market": "US",
+      "style": "macro_growth",
+      "weight": 0.7,
+      "note": "史上最伟大的赚钱机器，1981-2010在Duquesne年化~30%",
+      "books": [
+        "无独立著作(理念见Jack Schwager《新金融怪杰》访谈)"
+      ],
+      "annualized_return_since_inception": "~30% (1981-2010 Duquesne)",
+      "annualized_return_15yr_est": "~15%",
+      "tier": 2
+    }
+  },
+  "CN": {
+    "高瓴资本": {
+      "fund_name": "Hillhouse Capital",
+      "cn_name": "高瓴资本 / 张磊",
+      "market": "CN",
+      "style": "healthcare_consumer_tech",
+      "weight": 1.0,
+      "note": "张磊，大消费+医疗+科技，私募（通过top10_holders反向查找）；2005年成立，15年年化~20%+",
+      "books": [
+        "《价值》(张磊著，高瓴投资哲学)"
+      ],
+      "annualized_return_15yr_est": "~20%+",
+      "tier": 1
+    },
+    "淡水泉": {
+      "fund_name": "Freshspring Investment",
+      "cn_name": "淡水泉 / 赵军",
+      "market": "CN",
+      "style": "contrarian_value",
+      "weight": 0.8,
+      "note": "赵军，逆向价值，私募；2007年成立，15年年化~15%+",
+      "books": [
+        "无独立著作"
+      ],
+      "annualized_return_15yr_est": "~15%+",
+      "tier": 2
+    },
+    "高毅资产-邓晓峰": {
+      "fund_name": "Goyoo Capital - Deng Xiaofeng",
+      "cn_name": "高毅资产 / 邓晓峰",
+      "market": "CN",
+      "style": "contrarian_growth",
+      "weight": 0.9,
+      "note": "邓晓峰，逆向+成长，私募；博时主题行业2007-2014年化~21%",
+      "books": [
+        "无独立著作"
+      ],
+      "annualized_return_15yr_est": "~18%",
+      "tier": 1
+    },
+    "高毅资产-冯柳": {
+      "fund_name": "Goyoo Capital - Feng Liu",
+      "cn_name": "高毅资产 / 冯柳",
+      "market": "CN",
+      "style": "weak_efficiency",
+      "weight": 0.9,
+      "note": "冯柳，弱者体系发明者，高换手价值投资，私募",
+      "books": [
+        "无独立著作(理念见于雪球/访谈)"
+      ],
+      "annualized_return_15yr_est": "~20%+",
+      "tier": 1
+    },
+    "景林资产": {
+      "fund_name": "Greenwoods Investment",
+      "cn_name": "景林资产 / 高云程",
+      "market": "CN",
+      "style": "consumer_tech",
+      "weight": 0.8,
+      "note": "高云程，消费+科技，私募；2004年成立，15年年化~15-20%",
+      "books": [
+        "无独立著作"
+      ],
+      "annualized_return_15yr_est": "~15-20%",
+      "tier": 2
+    },
+    "睿远基金-傅鹏博": {
+      "fund_name": "Ruiyuan Growth Value",
+      "cn_name": "睿远基金 / 傅鹏博",
+      "fund_codes": [
+        "007119.OF"
+      ],
+      "market": "CN",
+      "style": "long_term_value",
+      "weight": 0.8,
+      "note": "傅鹏博，长期价值，公募（tushare fund_portfolio可查）；兴全社会责任2009-2018年化~19%",
+      "books": [
+        "无独立著作"
+      ],
+      "annualized_return_15yr_est": "~19%",
+      "tier": 2
+    },
+    "睿远基金-赵枫": {
+      "fund_name": "Ruiyuan Equilibrium",
+      "cn_name": "睿远基金 / 赵枫",
+      "fund_codes": [
+        "007159.OF"
+      ],
+      "market": "CN",
+      "style": "balanced_value",
+      "weight": 0.7,
+      "note": "赵枫，均衡配置，公募（tushare fund_portfolio可查）",
+      "books": [
+        "无独立著作"
+      ],
+      "annualized_return_15yr_est": "~15%",
+      "tier": 2
+    },
+    "东方港湾": {
+      "fund_name": "Orient Harbor Investment",
+      "cn_name": "东方港湾 / 但斌",
+      "market": "CN",
+      "style": "consumer_growth",
+      "weight": 0.7,
+      "note": "但斌，消费成长，中国版巴菲特，私募；2004年成立，长期~15%+",
+      "books": [
+        "《时间的玫瑰》(但斌著)"
+      ],
+      "annualized_return_15yr_est": "~15%+",
+      "tier": 2
+    },
+    "段永平": {
+      "fund_name": "H&H International / Duan Yongping",
+      "cn_name": "段永平",
+      "market": "CN",
+      "style": "concentrated_value",
+      "weight": 0.9,
+      "note": "步步高/OPPO/vivo创始人转投资，重仓苹果/茅台/腾讯/伯克希尔，2006年以来年化~15-20%+",
+      "books": [
+        "《大道：段永平投资问答录》(雪球网友编纂，雪球ID：大道无形我有型)"
+      ],
+      "annualized_return_15yr_est": "~15-20%+",
+      "tier": 1
+    },
+    "中央汇金": {
+      "fund_name": "Central Huijin Investment",
+      "cn_name": "中央汇金",
+      "market": "CN",
+      "style": "national_team_sovereign",
+      "weight": 0.7,
+      "note": "国家队核心，中国投资有限责任公司全资子公司，长期持有四大行及央企蓝筹，换手极低",
+      "books": [
+        "无独立著作"
+      ],
+      "annualized_return_15yr_est": "N/A（政策性持股，非主动管理）",
+      "tier": 3
+    },
+    "中国证金": {
+      "fund_name": "China Securities Finance Corp",
+      "cn_name": "中国证金（证金公司）",
+      "market": "CN",
+      "style": "national_team_stabilizer",
+      "weight": 0.6,
+      "note": "国家队/救市主力，2015年股灾后大规模入市，通过基金专户分散持股",
+      "books": [
+        "无独立著作"
+      ],
+      "annualized_return_15yr_est": "N/A（政策性持股）",
+      "tier": 3
+    },
+    "社保基金": {
+      "fund_name": "National Social Security Fund",
+      "cn_name": "全国社保基金",
+      "market": "CN",
+      "style": "national_team_pension",
+      "weight": 0.7,
+      "note": "全国社会保障基金理事会，长期配置型资金，以委托投资为主，风格稳健",
+      "books": [
+        "无独立著作"
+      ],
+      "annualized_return_15yr_est": "~8%（年均投资收益）",
+      "tier": 3
+    },
+    "国新投资": {
+      "fund_name": "Guoxin Investment",
+      "cn_name": "国新投资",
+      "market": "CN",
+      "style": "national_team_soe_reform",
+      "weight": 0.5,
+      "note": "国有资本运营公司，中国国新控股旗下，参与国企改革和战略性持股",
+      "books": [
+        "无独立著作"
+      ],
+      "annualized_return_15yr_est": "N/A",
+      "tier": 3
+    },
+    "易方达-张坤": {
+      "fund_name": "E Fund Blue Chip",
+      "cn_name": "易方达基金 / 张坤",
+      "fund_codes": [
+        "005827.OF",
+        "110011.OF",
+        "009342.OF"
+      ],
+      "market": "CN",
+      "style": "concentrated_value",
+      "weight": 1.0,
+      "note": "张坤，A股巴菲特，极度集中(前10大占80%+)，白酒+互联网双主线；易方达中小盘2012-2021年化~29%",
+      "books": [
+        "无独立著作(以基金季报和年报致投资者信传播理念)"
+      ],
+      "annualized_return_15yr_est": "~20%+",
+      "tier": 1
+    },
+    "中欧-葛兰": {
+      "fund_name": "Zhong Ou Medical",
+      "cn_name": "中欧基金 / 葛兰",
+      "fund_codes": [
+        "003095.OF",
+        "006228.OF"
+      ],
+      "market": "CN",
+      "style": "healthcare_specialist",
+      "weight": 0.8,
+      "note": "葛兰，医药赛道最强基金经理，深度覆盖创新药/CXO/器械，中欧医疗健康2016年成立以来年化~15%+",
+      "books": [
+        "无独立著作"
+      ],
+      "annualized_return_15yr_est": "~15%+",
+      "tier": 2
+    },
+    "兴全-谢治宇": {
+      "fund_name": "Xingquan Heyuan",
+      "cn_name": "兴证全球基金 / 谢治宇",
+      "fund_codes": [
+        "011338.OF"
+      ],
+      "market": "CN",
+      "style": "balanced_growth",
+      "weight": 0.8,
+      "note": "谢治宇，均衡成长风格，分散持仓+左侧布局，兴全合润2013-2023年化~20%",
+      "books": [
+        "无独立著作"
+      ],
+      "annualized_return_15yr_est": "~20%",
+      "tier": 2
+    }
+  }
+}

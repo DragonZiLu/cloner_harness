@@ -1,0 +1,169 @@
+{
+  "version": "1.0",
+  "description": "Pabrai Cloner 超级投资者追踪评分标准",
+  "last_updated": "2026-05-25",
+
+  "scoring_weights": {
+    "d1_consensus":      { "max": 25, "description": "大师共识(仓位规模加权×Tier分级)" },
+    "d2_position_change": { "max": 25, "description": "持仓变动评分(新买/增持优先)" },
+    "d3_concentration":   { "max": 20, "description": "组合集中度评分" },
+    "d4_time_decay":      { "max": 15, "description": "时间衰减惩罚" },
+    "d5_valuation":       { "max": 15, "description": "估值安全边际(回本年数+清算硬底+No-Brainer)" },
+    "d6_cannibal":        { "max": 5,  "description": "食人族指数(回购率×盈利增长→百倍回报)" }
+  },
+
+  "signal_thresholds": {
+    "strong_clone":  { "score_min": 80, "label": "隐藏PE=1", "description": "3+大师共识+回本<3年+高集中度 (帕伯莱: Never Use Excel)" },
+    "active_follow": { "score_min": 65, "label": "复利机器", "description": "2+大师持有+持久护城河+合理估值" },
+    "watch_wait":    { "score_min": 50, "label": "困境雷达", "description": "有一定共识但信号不强，等待催化剂" },
+    "defer":         { "score_min": 0,  "label": "待机",     "description": "共识不足或数据过时，暂不行动" }
+  },
+
+  "investor_tier_rules": {
+    "tier_1_multiplier": 1.5,
+    "tier_2_multiplier": 1.0,
+    "tier_3_multiplier": 0.5,
+    "tier_1_investors": ["Warren Buffett", "Charlie Munger", "Li Lu", "Mohnish Pabrai", "Guy Spier", "高瓴资本", "段永平", "高毅资产-邓晓峰", "高毅资产-冯柳"],
+    "description": "Tier1=帕伯莱明确认可的克隆对象(×1.5), Tier2=知名价值投资者(×1.0), Tier3=政策性资金(×0.5)"
+  },
+
+  "consensus_rules": {
+    "min_investors_for_clone": 3,
+    "investor_weight_threshold": 0.7,
+    "primary_method": "position_weighted",
+    "formula": "Σ(portfolio_pct/100 × tier_multiplier)",
+    "description": "仓位规模加权共识: 不再简单计数，改为加权(仓位占比×Tier乘数)。帕伯莱: 只看大师Top3-5持仓"
+  },
+
+  "position_change_rules": {
+    "new_buy_threshold": 100,
+    "increase_threshold": 10,
+    "decrease_threshold": -10,
+    "description": "持仓变动百分比阈值"
+  },
+
+  "concentration_rules": {
+    "heavy_position_pct": 10,
+    "super_heavy_pct": 20,
+    "standard_position_pct": 5,
+    "description": "组合集中度分级阈值"
+  },
+
+  "time_decay_rules": {
+    "us_13f_max_delay_days": 90,
+    "cn_quarterly_max_delay_days": 60,
+    "fresh_threshold_days": 15,
+    "description": "数据新鲜度分级阈值"
+  },
+
+  "valuation_rules": {
+    "primary_method": "payback_years",
+    "payback_excellent": 2.0,
+    "payback_great": 3.0,
+    "payback_good": 4.0,
+    "payback_fair": 6.0,
+    "payback_expensive": 8.0,
+    "payback_formula": "EV / FCF_TTM",
+    "safety_margin_excellent": 20,
+    "safety_margin_good": 10,
+    "safety_margin_fair": 0,
+    "safety_margin_poor": -10,
+    "description": "估值分级阈值：优先使用回本年数(帕伯莱'Never Use Excel')，回退到安全边际(%)"
+  },
+
+  "hidden_pe_detection": {
+    "enabled": true,
+    "pe_le_1_threshold": 1.0,
+    "pe_le_2_threshold": 2.0,
+    "formula": "Market_Cap / (FCF_TTM * 3) <= 1",
+    "description": "检测3年FCF可覆盖市值的'潜在PE=1'股票（帕伯莱Fiat Chrysler案例）"
+  },
+
+  "liquidation_value_rules": {
+    "enabled": true,
+    "hard_floor_ratio": 2.0,
+    "soft_floor_ratio": 1.0,
+    "formula": "(流动资产 - 总负债) / 市值",
+    "max_bonus": 3,
+    "description": "清算价值硬底检测: >2×=极硬底(+3), >1×=软底(+1)。帕伯莱Reysas案例: 1600万市值vs8亿清算价值"
+  },
+
+  "no_brainer_rules": {
+    "enabled": true,
+    "pe_lt_1_bonus": 2,
+    "fcf_yield_gt_30_bonus": 1,
+    "max_bonus": 3,
+    "description": "No-Brainer一眼定价错误: PE<1(+2), FCF收益率>30%(+1)。帕伯莱: Thou shall never use Excel"
+  },
+
+  "cannibal_rules": {
+    "enabled": true,
+    "cannibal_formula": "回购率% × 盈利CAGR × 10",
+    "max_score": 5,
+    "levels": {
+      "extreme": {"min": 5, "label": "极致食人族"},
+      "strong": {"min": 4, "label": "强食人族"},
+      "medium": {"min": 3, "label": "中食人族"},
+      "weak": {"min": 2, "label": "弱食人族"},
+      "micro": {"min": 1, "label": "微食人族"}
+    },
+    "magic_threshold": 80,
+    "description": "食人族指数(帕伯莱百倍回报公式): 回购80%→5×, 90%→10×, 99%→100×"
+  },
+
+  "data_validation_rules": [
+    {
+      "field": "d1_consensus",
+      "range": [0, 25],
+      "anomaly_action": "flag_and_continue"
+    },
+    {
+      "field": "d2_position_change",
+      "range": [0, 25],
+      "anomaly_action": "flag_and_continue"
+    },
+    {
+      "field": "d3_concentration",
+      "range": [0, 20],
+      "anomaly_action": "flag_and_continue"
+    },
+    {
+      "field": "d4_time_decay",
+      "range": [0, 15],
+      "anomaly_action": "flag_and_continue"
+    },
+    {
+      "field": "d5_valuation",
+      "range": [0, 15],
+      "anomaly_action": "flag_and_continue"
+    },
+    {
+      "field": "d6_cannibal",
+      "range": [0, 5],
+      "anomaly_action": "flag_and_continue"
+    }
+  ],
+
+  "alert_rules": {
+    "score_drop_major":     { "threshold": 15, "description": "评分下降超过15分触发告警" },
+    "score_rise_major":     { "threshold": 10, "description": "评分上升超过10分触发告警" },
+    "signal_change":        { "description": "信号层级变化触发告警" },
+    "new_consensus":        { "description": "新达到3人共识阈值触发告警" },
+    "investor_exit":        { "description": "重要投资者清仓触发告警" }
+  },
+
+  "market_specific": {
+    "US": {
+      "filing_type": "13F-HR",
+      "filing_cycle": "quarterly",
+      "max_delay_days": 45,
+      "price_source": "yfinance"
+    },
+    "CN": {
+      "filing_type": "季报/半年报/年报",
+      "filing_cycle": "quarterly",
+      "max_delay_days": 30,
+      "price_source": "tushare"
+    }
+  }
+}
